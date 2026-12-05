@@ -69,7 +69,7 @@ What this shows:
    system on the same logs that are then scored raises it to 0.88. That is roughly the whole gap. Accuracy reported
    with per-dataset settings is an optimistic estimate of how a parser does on new logs.
 2. **Generic masks help on some systems and hurt on others.** They are essential where variables sit at the start of
-   a line, such as HPC (+0.15) and HealthApp (+0.12). They cost a lot on Linux (−0.46), where masking numbers merges
+   a line, such as HPC (+0.15) and HealthApp (+0.12). They cost a lot on Linux (−0.45), where masking numbers merges
    events that differ only in a number the labels treat as constant. On average they do not help: 0.775 against
    0.787.
 3. **Masking alone is not a parser.** It does well where variables look like variables, for example Apache, HDFS and
