@@ -1,5 +1,7 @@
 # Log Template Normalizer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128627.svg)](https://doi.org/10.5281/zenodo.25128627)
+
 **Turning raw log lines into event templates (`user <*> logged in from <*>`) is the first step of log triage. How
 well do simple, untuned methods do on real logs, and how much of the accuracy reported in the literature comes from
 tuning each method on the test logs themselves?**
