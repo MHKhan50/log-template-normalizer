@@ -1,5 +1,6 @@
 # Log Template Normalizer
 
+[![CI](https://github.com/MHKhan50/log-template-normalizer/actions/workflows/ci.yml/badge.svg)](https://github.com/MHKhan50/log-template-normalizer/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128627.svg)](https://doi.org/10.5281/zenodo.25128627)
 
 **Turning raw log lines into event templates (`user <*> logged in from <*>`) is the first step of log triage. How
